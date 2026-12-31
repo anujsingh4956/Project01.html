@@ -1,0 +1,83 @@
+
+.tagline {
+    color: #d4af37;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero {
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.hero-image img {
+    width: 350px;
+    max-width: 100%;
+    border-radius: 15px;
+}
+
+.category-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 25px;
+}
+
+.category-list a {
+    color: #d4af37;
+    border: 1px solid #d4af37;
+    padding: 12px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+.category-list a:hover {
+    background: #d4af37;
+    color: black;
+}
+
+.categories {
+    text-align: center;
+    padding: 40px 10px;
+}
+
+.categories h2 {
+    color: #d4af37;
+}
+
+.subtitle {
+    color: #aaa;
+    margin: -20px 0 35px;
+}
+
+.watch-card .category {
+    color: #aaa;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.watch-card .price {
+    font-size: 23px;
+    color: #d4af37;
+    font-weight: bold;
+}
+
+.watch-card button {
+    width: 100%;
+}
+
+@media(max-width: 700px) {
+    .hero-image img {
+        width: 100%;
+    }
+
+    .hero {
+        padding: 40px 7%;
+    }
+
+    .category-list {
+        gap: 10px;
+    }
+}
